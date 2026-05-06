@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+    <html lang="tr">
+<head>
+       <title>Bıçaklar | 3D Tasarım</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="Keywords" content="3d,karakter, modeller, oyun karakteri, tasarım, render">
+<link rel="shortcut icon" href="logo.png" >
+<style>
+    
+    * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.logo-area{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-area img{
+    width: 150px;
+}
+
+.logo-area span{
+    font-size: 20px;
+    font-weight: bold;
+    font-family: cursive;
+    color: #000000;
+}
+nav{
+
+    position: sticky;
+    top:0;
+    z-index: 1000;
+    width: 100%;
+    height: 7vh;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between; /* Sol menü — Sağ ikon grubu */
+    align-items: center;
+    padding: 0 20px;
+}
+
+
+/* Sol Menü */
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li a{
+    width: 800px;
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+}
+
+.menu li a:hover{
+    color: rgb(255, 20, 157);
+}
+
+/* Sağ ikonlar */
+.ikon-menu{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+}
+
+.ikon-menu img{
+    width: 30px;
+    height: 30px;
+}
+body{
+
+     background-image:url("arkaplanlar/arka1.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+          
+ 
+}
+
+footer {
+            background: rgba(0,0,0,0.8);
+            color: white;
+            padding: 40px;
+            margin-top: 50px;
+        }
+        
+        .sepete-ekle-ikon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 35px;
+    height: 35px;
+
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 1; /* hep görünür */
+}
+.photo-container {
+    display: flex; /* Yan yana dizme komutu */
+    justify-content: center; /* Ortalar */
+    gap: 40px; /* Fotoğraflar arası boşluk */
+    padding: 100px 20px; /* Navigasyon barın altında kalmaması için üstten boşluk */
+    flex-wrap: wrap; /* Ekran dolunca alt satıra geçer (mobil uyum) */
+}
+
+.photo-card {
+    width: calc(25% - 15px); /* 4 sütunlu düzen için genişlik */
+    background-color: transparent;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s; /* Üzerine gelince büyüme efekti için */
+    margin-bottom: 20px; /* Alt satıra geçtiğinde üsttekiyle mesafe */
+}
+
+.photo-card:hover {
+    transform: scale(1.05); /* Üzerine gelince %5 büyür */
+    border: 1px solid #A032E6; /* Senin mor renginle çerçeve */
+}
+
+.photo-card img {
+    width: 300px; /* Fotoğrafların sabit genişliği */
+    height: 300px; /* Kare yapmak için sabit yükseklik */
+    object-fit: cover; /* Fotoğrafın bozulmadan kutuya sığmasını sağlar */
+    border-radius: 8px;
+}
+
+.photo-card p {
+    margin-top: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+
+.hero h1 {
+    color: white;
+    font-size: 3.5rem; /* Oldukça büyük ve dikkat çekici */
+    font-weight: 800; /* Çok kalın */
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    line-height: 1.2;
+    /* Yazıya hafif bir derinlik ve yuvarlak bir his vermek için gölge */
+    text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero h1 span {
+    color: #A032E6; /* Senin mor rengin */
+    display: block;
+    font-size: 2rem;
+    letter-spacing: 8px;
+}
+@media (max-width: 1024px) {
+    .photo-card {
+        width: calc(50% - 15px); /* Tabletlerde 2 tane gösterir */
+    }
+}
+
+@media (max-width: 600px) {
+    .photo-card {
+        width: 100%; /* Mobilde tek tek gösterir */
+    }
+}
+.sepete-ekle-ikon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 35px;
+    height: 35px;
+
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 1; /* hep görünür */
+}
+.sepete-ekle-ikon img {
+    width: 18px;
+    height: 18px;
+    filter: invert(1); /* siyahı beyaza çevirir */
+}
+.sepete-ekle-ikon:hover {
+    background-color: #A032E6;
+    transform: scale(1.1);
+}
+</style>
+</head>
+
+<body >
+    <nav>
+        <!-- LOGO + Yazı -->
+    <div class="logo-area">
+        <img src="logo.png">
+        <span>PRINTF STUDIO</span>
+    </div>
+
+ 
+ <ul class="menu">
+ <li><a href="index.php" > Anasayfa</a></LI>
+        <li><a href="karakterler.html" >Karakterler</a></li>
+        <li><a href="silahlar.html" ">Silahlar</a></li>
+        <li><a href="anahtarliklar.html" >Anahtarlıklar</a></li>
+        <li><a href="bicaklar.html" >Bıçaklar</a></li>
+        <li><a href="other.html" >Diğer</a></li>
+    </ul>
+
+    <!-- Sağ ikonlar -->
+    <ul class="ikon-menu">
+        <li><a href="https://www.instagram.com/3d.printf" target="_blank">
+            <img src="instagram.png">
+        </a></li>
+
+        <li><a href="auth_project/login.html">
+            <img src="user.png">
+        </a></li>
+
+        <li><a href="sepet.php">
+            <img src="bag.png">
+        </a></li>
+    </ul>
+
+</nav>
+
+   <main>
+    <div class="photo-container">
+       <div class="photo-card">
+
+    <!-- SEPET İKONU -->
+    <button class="sepete-ekle-ikon">
+        <img src="bag.png" alt="sepete ekle">
+    </button>
+
+    <!-- ÜRÜN GÖRSELİ -->
+    <img src="fotolar/4.png" alt="bıçak modeli">
+
+    <!-- YAZILAR -->
+    <p class="urun-adi">God of War Leviathan Baltası</p>
+    <p class="fiyat">₺1500</p>
+
+</div>    <div class="photo-card">
+
+    <!-- SEPET İKONU -->
+    <button class="sepete-ekle-ikon">
+        <img src="bag.png" alt="sepete ekle">
+    </button>
+
+    <!-- ÜRÜN GÖRSELİ -->
+    <img src="fotolar/20.png" alt="bıçak figürü">
+
+    <!-- YAZILAR -->
+    <p class="urun-adi">Valoran Vct Lockin Bıçak</p>
+    <p class="fiyat">₺850</p>
+
+</div>
+        
+             <div class="photo-card">
+
+    <!-- SEPET İKONU -->
+    <button class="sepete-ekle-ikon">
+        <img src="bag.png" alt="sepete ekle">
+    </button>
+
+    <!-- ÜRÜN GÖRSELİ -->
+    <img src="fotolar/photo_6023957899597516288_y.jpg" alt="bıçak figürü">
+
+    <!-- YAZILAR -->
+    <p class="urun-adi">Valorant Lotus Çiçeği Bıçağı</p>
+    <p class="fiyat">₺670</p>
+
+</div>   
+    </div>
+</main>
+    <footer>
+    <ul>
+        <li><a href="hakkimda.html"><em>Hakkımızda</em></a></li>
+        <li>
+            <h3>İletişim</h3>
+            <ul>
+                <li>printf3d@gmail.com</li>
+                <li>+05011219970</li>
+            </ul>
+        </li>
+        <li><a href="https://www.instagram.com/3d.printf" target="_blank">Instagram</a></li>
+    </ul>
+</footer>
+</body>
+</html>

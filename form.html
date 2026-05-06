@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+  <html lang="tr"></html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="logo.png" >
+    <title>PRINTF STUDIO-FORM</title>
+    <style>
+        /* Bu CSS kodları, formun ortalanmasını ve güzel görünmesini sağlar */
+        body {
+            background-image: url("arkaplanlar/arka1.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            
+            /* Formu sayfanın ortasına hizalamak için Flexbox kullanımı */
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+            justify-content: center; 
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        
+        form {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(245, 240, 240, 0.2);
+            width: 300px; /* Form genişliğini belirle */
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            text-align: center;
+            color: #ffffff;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"], 
+        input[type="tel"], 
+        input[type="email"], 
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        
+        input[type="submit"] {
+            width: 100%;
+            background-color: #630f55;
+            color: white;
+            padding: 14px 20px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        input[type="submit"]:hover {
+            background-color: #f30ad4;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>PRINTF STUDIO'YA HOŞGELDİNİZ</h1>
+    
+    <form action="kayit.php" method="POST">
+        <table>
+            <tr> 
+                <td><input type="text" placeholder="İsminiz" name="isim"/></td>
+            </tr>
+            <tr>
+                <td><input type="text" placeholder="Soyadınız" name="soyad"/></td> 
+            </tr>
+            <tr> 
+                <td><input type="tel" placeholder="Numaranız" name="telefon"/></td>
+            </tr>
+            <tr>
+                <td><input type="email" placeholder="E-posta" name="eposta"/></td>
+            </tr>
+            <tr>
+                <td><input type="password" placeholder="Şifre" name="sifre"/></td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="Kayıt Ol" /></td>
+                <td><input type="submit" value="Giriş Yap" /></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="../logo.png">
+    <title>GİRİŞ YAP | 3D TASARIM</title>
+    <style> 
+     body {
+        background-image: url("../arkaplanlar/canva2.png");
+        display: flex;
+        justify-content: center;
+        height: 100vh;
+         background-color: #ffffff;
+    margin: 0;
+    background-position: left; 
+    background-repeat: no-repeat;
+   position: relative;
+    height: 100vh;
+    background-size: auto 100%;
+    }
+
+h2 {
+    
+    font-size: 24px;
+    color: #ec7575;
+    text-align: center;
+    margin-bottom: 20px;
+    position: absolute;
+    right: 50px;
+    top: 35%;
+    transform: translateY(-50%);
+    width: 300px;
+}
+
+.input-grubu {
+    display: flex;
+    justify-content: flex-end; 
+    padding: 10px;
+}
+form {
+    position: absolute;
+    right: 50px;  
+    top: 50%;
+    transform: translateY(-50%);
+    width: 300px;
+}
+input[type="email"],
+input[type="password"] {
+ width: 100%;
+ padding: 10px;
+ box-sizing: border-box;
+            border: 1px solid #ff838d;
+            border-radius: 4px;
+    margin: 8px 0;
+}
+input[type="submit"] {
+width: 100%;
+
+background-color: #d46275;
+padding: 14px 20px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+}
+input[type="submit"]:hover {
+            background-color: #f3a0a0;
+        }
+        a{
+            color: #ee7aa1;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    
+       <h2>GİRİŞ YAP</h2>
+    <form action="login.php" method="post"><!-- bu form gonderilince hangi dosya caliscak onu soyluyoruz ve method post ile verileri gonderiyoruz -->   
+        <input type="email" name="email" placeholder="E-posta" required><br>
+        <input type="password" name="password" placeholder="Şifre" required><br>
+       <tr><td><input type="submit" value="Giriş Yap"></td>
+<td><P>Hesabınız yok mu? <a href="register.html">Kayıt Ol</a></P></td></tr>
+    </form>
+</body>
+</html>
